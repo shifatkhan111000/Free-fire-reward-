@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FF Reward Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <div class="brand">FF REWARD HUB</div>
+
+    <!-- STEP 1: UID FIRST -->
+    <section class="screen" id="uidScreen">
+      <div class="card">
+        <div class="icon">🎁</div>
+        <h1>Enter Player UID</h1>
+        <p>Enter your Free Fire UID to view your available reward.</p>
+        <input id="uid" type="text" inputmode="numeric" maxlength="15" placeholder="Enter UID">
+        <button id="continueBtn">CONTINUE</button>
+        <div class="error" id="error"></div>
+      </div>
+    </section>
+
+    <!-- STEP 2 -->
+    <section class="screen hidden" id="rewardScreen">
+      <div class="uid-bar">Player UID: <b id="playerUid"></b></div>
+
+      <div class="reward-wrapper">
+        <img src="rewards.jpg" class="reward-image" alt="9 bundle rewards">
+        <!-- Invisible clickable area aligned with the CLAIM NOW button inside the image -->
+        <button id="claimBtn" class="image-claim-btn" aria-label="Claim reward"></button>
+      </div>
+
+      <p class="note">This page is a frontend interface and does not connect to a Free Fire account.</p>
+    </section>
+
+    <!-- STEP 3 -->
+    <section class="screen hidden" id="doneScreen">
+      <div class="card done">
+        <div class="success">✓</div>
+        <h1>Claim Submitted</h1>
+        <p>Your request was processed for UID <b id="doneUid"></b>.</p>
+        <p class="note">For real account delivery, use an official Free Fire redemption/account system.</p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

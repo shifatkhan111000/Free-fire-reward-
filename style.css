@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;background:#090a0d;color:#fff;font-family:Arial,Helvetica,sans-serif}
+.app{width:min(520px,100%);margin:auto;padding:16px}
+.brand{text-align:center;font-size:21px;font-weight:900;color:#ffd02f;padding:14px 0 18px}
+.screen{width:100%}
+.hidden{display:none}
+.card{background:#15171d;border:1px solid #2c303a;border-radius:18px;padding:28px 20px;text-align:center}
+.icon{font-size:48px;margin-bottom:10px}
+.card h1{margin:5px 0 8px;font-size:25px}
+.card p{color:#9da4b2;font-size:14px;line-height:1.6;margin:0 0 22px}
+input{width:100%;height:54px;border-radius:10px;border:1px solid #393e49;background:#0b0d11;color:#fff;padding:0 15px;font-size:17px;outline:none}
+input:focus{border-color:#ffd02f}
+button{width:100%;height:53px;border:0;border-radius:10px;background:#ffd02f;color:#15120a;font-size:16px;font-weight:900;margin-top:12px;cursor:pointer}
+.error{height:18px;color:#ff6677;font-size:12px;margin-top:8px}
+.uid-bar{background:#15171d;border:1px solid #2c303a;border-radius:10px;padding:13px 15px;margin-bottom:12px;font-size:13px;color:#aeb4c1}
+.uid-bar b{color:#fff}
+.reward-wrapper{position:relative;width:100%;line-height:0}
+.reward-image{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #343944}
+.image-claim-btn{position:absolute;left:10%;width:80%;top:85.5%;height:8%;margin:0;padding:0;border:0;border-radius:10px;background:transparent;color:transparent;cursor:pointer;font-size:0}
+.image-claim-btn:focus{outline:2px solid rgba(255,208,47,.8);outline-offset:2px}
+.note{text-align:center;color:#777f8e;font-size:10px;line-height:1.5;margin:12px 8px}
+.done{padding:45px 20px}
+.success{width:64px;height:64px;border-radius:50%;background:#1d3b25;color:#5af078;display:grid;place-items:center;margin:0 auto 15px;font-size:35px;font-weight:900}
+.done h1{margin-bottom:10px}
+.done p{color:#9da4b2;font-size:13px;line-height:1.6}
+@media(max-width:400px){.app{padding:10px}.brand{font-size:18px}.card{padding:23px 16px}}
